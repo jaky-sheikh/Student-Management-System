@@ -39,7 +39,7 @@ Student-Management-System/
 2. Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/jaky-sheikh/Student-Management-System.git
 ```
 
 3. Navigate to the project directory:
