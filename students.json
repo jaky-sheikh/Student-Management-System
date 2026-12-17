@@ -1,0 +1,37 @@
+{
+    "101": {
+        "name": "Abrar",
+        "age": 10,
+        "marks": 85.0
+    },
+    "102": {
+        "name": "Hasan",
+        "age": 21,
+        "marks": 80.0
+    },
+    "103": {
+        "name": "Anas",
+        "age": 10,
+        "marks": 77.0
+    },
+    "105": {
+        "name": "Mamun",
+        "age": 23,
+        "marks": 80.0
+    },
+    "106": {
+        "name": "Carl",
+        "age": 23,
+        "marks": 82.0
+    },
+    "108": {
+        "name": "Roni",
+        "age": 30,
+        "marks": 88.0
+    },
+    "109": {
+        "name": "Sara",
+        "age": 20,
+        "marks": 80.0
+    }
+}
